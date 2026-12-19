@@ -1,0 +1,24 @@
+StreetTrader
+
+StreetTrader adalah proyek pengembangan sistem analisis pasar finansial berbasis struktur market dan volume profile.
+
+Modul Utama
+
+- Market Structure Analysis
+- Smart Money Concepts (SMC)
+- Fixed Range Volume Profile
+- Point of Control (POC)
+- Value Area High (VAH)
+- Value Area Low (VAL)
+- Multi-Timeframe Analysis
+- Trading Journal
+- Backtesting
+
+Market
+
+- XAUUSD
+- BTCUSD
+
+Development
+
+Project ini dikembangkan secara bertahap dengan fokus pada analisis, pengujian, dan dokumentasi sistem.
